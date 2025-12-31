@@ -17,7 +17,7 @@ The player is allowed a maximum of 6 incorrect guesses before the game ends.
 
 ## How to Run the Project
 1. Download or clone the repository
-2. Open the project folder in VS Code
+2. Open the project folder in Any python IDE
 3. Run the file using the command:
    python hangman.py
 
